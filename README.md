@@ -2,7 +2,7 @@
 
 A tool that rates how strong a password is, from 0 (very weak) to 4 (very strong), and says what to improve.
 
-Built for my cybersecurity practice, Foundation University Islamabad (FUSST).
+A student project at Foundation University Islamabad (FUSST).
 
 ## How the score works
 
